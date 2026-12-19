@@ -1,0 +1,10 @@
+{
+  "name": "Action Economy Tracker",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Track actions, reactions and movement on tokens, and share image notes from scene assets.",
+  "author": "Action Economy Tracker",
+  "icon": "icon.svg",
+  "background_url": "background.html",
+  "action": {"title":"Action Economy Tracker", "icon":"icon.svg", "popover":"index.html", "height":610, "width":410}
+}
